@@ -1,7 +1,7 @@
 # 🍃 Leaf Optimize
 
 **Versi:** Stabil (`BAT-Only` + `Manifest Rollback`)  
-**Platform:** Windows *(Disarankan uji coba di VM terlebih dahulu)*
+**Platform:** Windows
 
 ---
 
@@ -38,7 +38,7 @@ Leaf-Optimize-BAT\
 ### Membuat Struktur Folder dari Nol
 ```cmd
 mkdir Leaf-Optimize-BAT
-cd Leaf-Project-BAT
+cd Leaf-Optimize-BAT
 mkdir lib
 mkdir modules
 ```
@@ -48,19 +48,19 @@ mkdir modules
 ## 2. Cara Pakai
 
 1. Letakkan folder di *path* tanpa tanda kutip.
-2. Klik dua kali **`LeafProject.bat`**.
+2. Klik dua kali **`LeafOptimize.bat`**.
 3. Klik **Yes** pada dialog UAC untuk memberikan hak Administrator.
 4. Jalankan modul sesuai urutan aman pada [Bagian 6](#6-urutan-pengujian-aman).
 
 > **Aturan Penting:**
 > * **Jangan me-rename folder** setelah *script* dijalankan.
-> * **Jangan menjalankan file modul secara langsung**; selalu masuk melalui menu utama `LeafProject.bat`.
+> * **Jangan menjalankan file modul secara langsung**; selalu masuk melalui menu utama `LeafOptimize.bat`.
 
 ---
 
 ## 3. Lokasi Log, Backup, dan Manifest
 
-Semua data sesi dan pemulihan disimpan di direktori `%ProgramData%\LeafProject\`:
+Semua data sesi dan pemulihan disimpan di direktori `%ProgramData%\LeafOptimize\`:
 
 | Lokasi Path | Keterangan |
 | :--- | :--- |
@@ -146,8 +146,8 @@ Untuk menyesuaikan pengecualian *autorun*, buka `modules\07-autorun.bat` lalu ed
 1. Tekan **`Win + R`**, ketik `cmd`, lalu tekan **Enter**.
 2. Jalankan perintah berikut:
    ```cmd
-   cd /d "C:\path\ke\Leaf-Project-BAT"
-   LeafProject.bat
+   cd /d "C:\path\ke\Leaf-Optimize-BAT"
+   LeafOptimize.bat
    ```
 3. Simpan pesan *error* yang tampil jika membutuhkan bantuan lebih lanjut.
 
@@ -156,7 +156,7 @@ Untuk menyesuaikan pengecualian *autorun*, buka `modules\07-autorun.bat` lalu ed
 ## 8. Batasan & Catatan Risiko
 
 * **Pemulihan & Data:**
-  * Paket **AppX** tidak dapat di-*rollback* oleh Leaf Project; silakan *install* ulang melalui Microsoft Store jika dibutuhkan kembali.
+  * Paket **AppX** tidak dapat di-*rollback* oleh Leaf Optimize; silakan *install* ulang melalui Microsoft Store jika dibutuhkan kembali.
   * Nilai *registry* *autorun* aman karena menggunakan metode *rename*, bukan hapus lalu tulis ulang.
   * Pada *policy value* biasa, nilai yang memuat tanda kutip ganda (`"`) dapat berubah bentuk saat ditulis ulang.
 * **Path & Karakter Nama:**
