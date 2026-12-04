@@ -1,4 +1,4 @@
-# 🍃 Leaf Project
+# 🍃 Leaf Optimize
 
 **Versi:** Stabil (`BAT-Only` + `Manifest Rollback`)  
 **Platform:** Windows *(Disarankan uji coba di VM terlebih dahulu)*
@@ -7,7 +7,7 @@
 
 ## Ringkasan
 
-**Leaf Project** adalah utilitas optimasi dan *debloat* Windows berbasis *batch* (`.bat`) murni tanpa file `.ps1` permanen. PowerShell hanya dipanggil *inline* untuk tugas yang tidak dapat dilakukan *batch* secara langsung: **AppX**, **Restore Point**, **rename nilai registry**, dan **enumerasi scheduled task**.
+**Leaf Optimize** adalah utilitas optimasi dan *debloat* Windows berbasis *batch* (`.bat`) murni tanpa file `.ps1` permanen. PowerShell hanya dipanggil *inline* untuk tugas yang tidak dapat dilakukan *batch* secara langsung: **AppX**, **Restore Point**, **rename nilai registry**, dan **enumerasi scheduled task**.
 
 ### Prinsip Utama
 * **Non-destruktif:** Tidak menghapus file atau nilai *registry*; hanya melakukan *rename*, *disable*, atau tulis ulang.
@@ -19,8 +19,8 @@
 ## 1. Struktur Folder
 
 ```text
-Leaf-Project-BAT\
-├── LeafProject.bat          <- Jalankan file ini
+Leaf-Optimize-BAT\
+├── LeafOptimize.bat          <- Jalankan file ini
 ├── lib\
 │   └── common.bat           <- Pustaka fungsi bersama
 ├── modules\
@@ -37,7 +37,7 @@ Leaf-Project-BAT\
 
 ### Membuat Struktur Folder dari Nol
 ```cmd
-mkdir Leaf-Project-BAT
+mkdir Leaf-Optimize-BAT
 cd Leaf-Project-BAT
 mkdir lib
 mkdir modules
